@@ -49,6 +49,16 @@ export const projects: Project[] = [
     demo: 'https://thenextqr.vercel.app'
   },
   {
+    name: 'Agent Readiness Score',
+    directory: 'agent-readiness',
+    tags: ['Web App'],
+    description:
+      'Scan an online store and see how well AI shopping agents can find, read, and buy its products.',
+    openSource: true,
+    repository: 'https://github.com/ejekanshjain/agent-readiness',
+    demo: 'https://agent-readiness-gamma.vercel.app'
+  },
+  {
     name: 'AI SDK Provider for Grok CLI',
     directory: 'ai-sdk-provider-grok-cli',
     tags: ['npm Package', 'Library'],
@@ -122,7 +132,7 @@ export const projects: Project[] = [
     directory: 'flight-sim',
     tags: ['Game'],
     description:
-      'Fly 11 aircraft, from a Cessna to Concorde, through 23 missions over a generated island.',
+      'Fly 12 aircraft, from a Cessna to the Space Shuttle, through 38 missions over nine islands, with a controller or touch.',
     openSource: true,
     repository: 'https://github.com/ejekanshjain/flight-sim',
     demo: 'https://flight-sim-ten-blue.vercel.app'
@@ -279,6 +289,7 @@ export const projects: Project[] = [
     description:
       'Manage restaurant menus, table orders, staff, invoices, and payments in one place. Connect AI tools to read your restaurant data.',
     openSource: false,
+    repository: 'https://github.com/ejekanshjain/twilight-halo',
     demo: 'https://www.grubbitt.com'
   }
 ]
